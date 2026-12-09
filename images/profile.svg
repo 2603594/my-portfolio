@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" role="img" aria-labelledby="t">
+  <title id="t">Gold shield with a padlock on a navy blue circle</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b3f73"/>
+      <stop offset="1" stop-color="#07152b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7d98a"/>
+      <stop offset="1" stop-color="#e0a92b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="140" cy="140" r="140" fill="url(#bg)"/>
+  <g fill="none" stroke="#f2c14e" stroke-opacity="0.18" stroke-width="2">
+    <circle cx="140" cy="140" r="115"/>
+    <circle cx="140" cy="140" r="95"/>
+  </g>
+  <path d="M140 52 L210 78 V138 C210 182 180 212 140 228 C100 212 70 182 70 138 V78 Z" fill="url(#gold)"/>
+  <path d="M140 66 L198 87 V138 C198 175 173 200 140 214 C107 200 82 175 82 138 V87 Z" fill="#0b1f3a"/>
+  <path d="M118 132 V116 a22 22 0 0 1 44 0 V132" fill="none" stroke="#f2c14e" stroke-width="10" stroke-linecap="round"/>
+  <rect x="106" y="130" width="68" height="54" rx="10" fill="url(#gold)"/>
+  <circle cx="140" cy="152" r="8" fill="#0b1f3a"/>
+  <rect x="136" y="155" width="8" height="16" rx="3" fill="#0b1f3a"/>
+</svg>
